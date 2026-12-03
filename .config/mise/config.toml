@@ -1,9 +1,11 @@
 [tools]
 node = "lts"
+"npm:@anthropic-ai/sandbox-runtime" = "latest"
 "npm:little-coder" = "latest"
 "npm:pnpm" = "latest"
 python = "3.13.14"
 ruby = "3.3.12"
+terraform = "latest"
 
 [settings]
 activate_aggressive = true
