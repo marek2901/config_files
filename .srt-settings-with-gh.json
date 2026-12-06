@@ -67,6 +67,8 @@
       "~/.cursor",
       "~/.config/Cursor",
       "~/.local/share/opencode",
+      "~/.cache/opencode-console",
+      "~/.local/share/opencode-console",
       "~/.local/state/opencode",
       "~/.cache/opencode",
       "~/.config/opencode"
