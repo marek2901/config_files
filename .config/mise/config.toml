@@ -1,6 +1,7 @@
 [tools]
 node = "lts"
 "npm:@anthropic-ai/sandbox-runtime" = "latest"
+"npm:@earendil-works/pi-coding-agent" = "latest"
 "npm:little-coder" = "latest"
 "npm:pnpm" = "latest"
 python = "3.13.14"
