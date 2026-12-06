@@ -63,6 +63,7 @@
       "/tmp/claude-1000",
       "~/.claude",
       "~/.claude.json",
+      "~/.pi",
       "~/.cursor",
       "~/.config/Cursor",
       "~/.local/share/opencode",
