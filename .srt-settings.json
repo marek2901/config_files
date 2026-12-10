@@ -137,5 +137,6 @@
       "*.gitlab.com"
     ],
     "deniedDomains": []
-  }
+  },
+  "allowPty": true
 }
