@@ -41,6 +41,15 @@ return {
       slash_commands = {
         auto_trigger = false,
       },
+      -- "pi-acp" is a built-in agentic.nvim provider (command = "pi-acp");
+      -- provided by the global `pi-acp` adapter package on PATH.
+      providers = {
+        ["pi-acp"] = {
+          name = "Pi ACP",
+          command = "pi-acp",
+          env = {},
+        },
+      },
   },
   keys = {
     {
@@ -66,6 +75,12 @@ return {
       function() toggle_provider("cursor-acp") end,
       mode = { "n", "v" },
       desc = "Agentic Cursor",
+    },
+    {
+      "<leader>ap",
+      function() toggle_provider("pi-acp") end,
+      mode = { "n", "v" },
+      desc = "Agentic Pi",
     },
     {
       "<leader>aa",
