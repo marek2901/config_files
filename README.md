@@ -1,55 +1,50 @@
 [![committers.top badge](https://user-badge.committers.top/malta_private/marek2901.svg)](https://user-badge.committers.top/malta_private/marek2901)
 
-# ✨ YADM config files
+# 🗃️ dotfiles
 
-### 🐙 [YADM](https://thelocehiliosan.github.io/yadm)
-**Yet another dotfiles manager**
-> 💾 Simple tool to store your dotfiles on GitHub
+> My dotfiles, versioned with [yadm](https://yadm.io) — one repo, every machine.
 
-## 🚀 Usage
+Everything tracked here lives in `$HOME` and is managed by [YADM](https://thelocehiliosan.github.io/yadm)
+("yet another dotfiles manager"), so the same setup can be cloned onto a fresh box in one command.
 
-### 🖥️ Clone on a brand new machine
+## 🚀 New machine
+
 ```bash
 yadm clone git@github.com:marek2901/config_files.git
 ```
 
-### ➕ Add new files
+## 📦 What's in here
+
+| Area | File(s) | Notes |
+| --- | --- | --- |
+| 🐚 Shell | `.zshrc`, `.zshenv`, `.zlogin`, `.zimrc`, `.zsh-completions/` | zsh + [zimfw](https://github.com/zimfw/zimfw) (git, completions, syntax highlighting, history substring search, `z`) |
+| 🔗 Shared shell | `.shellrc-common.sh`, `.bashrc` | aliases and env used by zsh *and* bash |
+| 🖥 Terminal | `.config/kitty/` | kitty + light/dark/auto themes, tab bar, smart URL opener (mosh-friendly) |
+| ♻️ Multiplexer | `.tmux.conf` | prefix `C-a`, vim pane keys (`h j k l`), `v`/`s` splits, OSC 52 clipboard |
+| ✍️ Editor | `.config/nvim/`, `.vimrc`, `.ideavimrc` | [LazyVim](https://www.lazyvim.org) + agentic plugins; IdeaVim for JetBrains |
+| 🧰 Toolchains | `.config/mise/config.toml` | [mise](https://mise.jdx.dev) pins node, python, ruby, terraform… |
+| 🌱 Git | `.gitconfig` | aliases (`g` = git, `gco` = checkout, …) |
+| 🏃 Scripts | `.bin/` | helper scripts on `$PATH` (`update-all`, `clide`, `rpbcopy`, …) |
+
+## 🔁 Daily use
+
 ```bash
-yadm add .filerc
-yadm commit -am "added filerc"
+yadm status                        # what changed?
+yadm add .zshrc                    # track a new file
+yadm commit -am "tweak zsh"
 yadm push origin master
 ```
 
-### 💾 Save changes
-```bash
-yadm commit -am "modified file filerc added bla bla"
-yadm push origin master
-```
+`yadm diff`, `yadm log` and `yadm edit` work like their git equivalents, just without `cd`-ing into the repo.
+
+## 🙈 Not tracked
+
+Machine-specific and secret bits stay out of git — they're sourced only if present:
+
+- `~/.zshrc.local` — machine-specific setup
+- `~/.zshrc.secret` — env vars / tokens
+- anything else not explicitly `yadm add`ed
 
 ## 📜 License
 
-Distributed under the [MIT License](https://opensource.org/license/mit/).
-
-```text
-MIT License
-
-Copyright (c) 2025 Marek Dziewit
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+[MIT](https://opensource.org/license/mit/) © 2025 Marek Dziewit
