@@ -2,9 +2,9 @@
 
 # 🗃️ dotfiles
 
-> My dotfiles, versioned with [yadm](https://yadm.io) — one repo, every machine.
+> My dotfiles, versioned with [yadm](https://github.com/yadm-dev/yadm) — one repo, every machine.
 
-Everything tracked here lives in `$HOME` and is managed by [YADM](https://thelocehiliosan.github.io/yadm)
+Everything tracked here lives in `$HOME` and is managed by [YADM](https://github.com/yadm-dev/yadm)
 ("yet another dotfiles manager"), so the same setup can be cloned onto a fresh box in one command.
 
 ## 🚀 New machine
