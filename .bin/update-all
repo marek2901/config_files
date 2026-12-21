@@ -124,6 +124,11 @@ main() {
   if which tldr &> /dev/null; then
     tldr --update
   fi
+
+  ### Strata (only runs if strata is installed; --yes never stops a loaded model)
+  if which strata &> /dev/null && strata --version &> /dev/null; then
+    strata update --yes
+  fi
 }
 
 self_update
