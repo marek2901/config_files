@@ -125,9 +125,9 @@ main() {
     tldr --update
   fi
 
-  ### Strata (only runs if strata is installed; --yes never stops a loaded model)
+  ### Strata (only runs if strata is installed; stop+restart a loaded model if needed)
   if which strata &> /dev/null && strata --version &> /dev/null; then
-    strata update --yes
+    strata update --yes --stop-model --start-again
   fi
 }
 
