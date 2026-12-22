@@ -47,6 +47,10 @@ lua/
 - Nerd Font
 - ACP provider binary (e.g. `claude`, `opencode`, `cursor-agent`) on `$PATH`
 
+## Notes for agents
+
+See [agentic.agents.md](agentic.agents.md) for details: the little-coder ACP bridge, why `PI_ACP_PI_COMMAND` requires a wrapper script, and fresh-machine setup steps.
+
 ## Install
 
 ```sh
