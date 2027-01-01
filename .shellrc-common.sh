@@ -185,15 +185,7 @@ if [[ -d "$HOME/.lmstudio/bin" ]]; then
 fi
 ###
 
-### podman alias (only if there is no docker aside)
-if which podman &> /dev/null && ! which docker &> /dev/null; then
-  alias docker=podman
-fi
-
-### podman-compose alias (only if there is no docker-compose aside)
-if which podman-compose &> /dev/null && ! which docker-compose &> /dev/null; then
-  alias docker-compose=podman-compose
-fi
+### docker/podman routing is handled by shims in ~/.local/bin (docker -> podman), not aliases
 
 ### Rustup
 if test -s "$HOME/.cargo/env"; then
